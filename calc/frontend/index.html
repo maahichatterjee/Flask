@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CalcSpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Authentication Section -->
+        <section id="auth-section" class="auth-card">
+
+            <div class="logo">✦ CalcSpace</div>
+            <h1>Welcome aboard.</h1>
+            <p class="subtitle">Your personal calculation space.</p>
+
+            <div class="auth-tabs">
+                <button id="login-tab" class="tab active"
+                    onclick="showAuth('login')">Login</button>
+
+                <button id="signup-tab" class="tab"
+                    onclick="showAuth('signup')">Sign Up</button>
+            </div>
+
+            <form id="auth-form">
+                <label for="email">Email address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="you@example.com"
+                    required
+                >
+
+                <button type="submit" id="auth-submit" class="primary-btn">
+                    Login
+                </button>
+            </form>
+
+            <p id="auth-message" class="message"></p>
+
+            <p class="auth-note">
+                Demo authentication · No password required
+            </p>
+
+        </section>
+
+
+        <!-- Calculator Section -->
+        <section id="calculator-section" class="calculator-card hidden">
+
+            <header class="top-bar">
+                <div>
+                    <div class="logo">✦ CalcSpace</div>
+                    <p id="user-email"></p>
+                </div>
+
+                <button id="logout-btn" class="logout-btn">
+                    Logout ↗
+                </button>
+            </header>
+
+            <div class="calculator">
+                <div class="calculator-heading">
+                    <span>YOUR CALCULATOR</span>
+                    <span class="status">● ONLINE</span>
+                </div>
+
+                <div class="display">
+                    <div id="expression">Ready to calculate</div>
+                    <div id="result">0</div>
+                </div>
+
+                <div class="keypad">
+                    <button class="key utility" data-action="clear">AC</button>
+                    <button class="key utility" data-action="delete">DEL</button>
+                    <button class="key operator" data-value="div">÷</button>
+                    <button class="key operator" data-value="mul">×</button>
+
+                    <button class="key" data-number="7">7</button>
+                    <button class="key" data-number="8">8</button>
+                    <button class="key" data-number="9">9</button>
+                    <button class="key operator" data-value="sub">−</button>
+
+                    <button class="key" data-number="4">4</button>
+                    <button class="key" data-number="5">5</button>
+                    <button class="key" data-number="6">6</button>
+                    <button class="key operator" data-value="add">+</button>
+
+                    <button class="key" data-number="1">1</button>
+                    <button class="key" data-number="2">2</button>
+                    <button class="key" data-number="3">3</button>
+                    <button class="key equals" data-action="calculate">=</button>
+
+                    <button class="key zero" data-number="0">0</button>
+                    <button class="key" data-action="decimal">.</button>
+                </div>
+
+                <p id="calc-message" class="message"></p>
+            </div>
+
+            <p class="footer-note">Powered by your Flask API</p>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
