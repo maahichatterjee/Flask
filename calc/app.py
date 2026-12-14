@@ -19,7 +19,7 @@ def home():
 @app.route("/signup/", methods =["POST"])
 def signup():
     data = request.get_json()
-    email = data.get("email", " ").strip().lower()
+    email = data.get("email", "").strip().lower()
 
     if not email:
         return jsonify(error='email is mandatory')
@@ -54,7 +54,7 @@ def login ():
 # /operation/?num1=10,  
 @app.route("/operation/")
 def operation():
-    token= request.headers.get("Authorization", "").replace("Bearer ", "")
+    token= request.headers.get("Authorization", "").replace("Bearer", "")
     if token not in sessions:
         return jsonify(error ="please login first")
 

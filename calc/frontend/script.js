@@ -207,6 +207,7 @@ async function calculate() {
 
         const data = await response.json();
 
+        console.log(data)
         if (!response.ok) {
             if (response.status === 401) {
                 sessionStorage.clear();
