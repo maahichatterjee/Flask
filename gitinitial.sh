@@ -1,7 +1,7 @@
 
 
 git add .
-git commit -m "calc"
+git commit -m "v2"
 git push -u origin main
 
 # create a file name gitinitial ---->sh gitinitial.sh 
